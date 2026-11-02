@@ -24,8 +24,7 @@ git --version
 
 **Résultat obtenu :**
 
-<img width="606" height="238" alt="git" src="https://github.com/user-attachments/assets/66871eb8-dc93-4774-a9a4-db41a60fb99a" />
-
+<img width="606" height="238" alt="git" src="https://github.com/user-attachments/assets/bdbcc774-1cb3-4c6b-baa5-66ba55270bb4" />
 
 ## 2. WebStorm
 ### Installation
@@ -41,7 +40,7 @@ Ouvrir **Help → About** dans WebStorm pour consulter sa version.
 
 **Résultat obtenu :**
 
-<img width="492" height="334" alt="webstorm" src="https://github.com/user-attachments/assets/3f705dca-702c-434d-b1d3-8be7513ea5cb" />
+<img width="492" height="334" alt="webstorm" src="https://github.com/user-attachments/assets/ec4f35c9-85a2-4238-829d-fdb8d585270e" />
 
 ## 3. Node.js
 
@@ -58,7 +57,7 @@ node --version
 
 **Résultat obtenu :**
 
-<img width="598" height="227" alt="node" src="https://github.com/user-attachments/assets/ac586806-f0c2-4470-abe4-7d2c929d58bc" />
+<img width="598" height="227" alt="node" src="https://github.com/user-attachments/assets/32989ce4-3710-4a48-84e7-8a63628c3557" />
 
 ## 4. npm
 
@@ -72,4 +71,4 @@ npm --version
 
 **Résultat obtenu :**
 
-<img width="587" height="217" alt="npm" src="https://github.com/user-attachments/assets/52bf073f-1f44-4041-98d2-c69cc2bddc18" />
+<img width="587" height="217" alt="npm" src="https://github.com/user-attachments/assets/13800dbc-9c68-4834-8cc7-7a91ca455c56" />
